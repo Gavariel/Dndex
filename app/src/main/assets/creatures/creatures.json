@@ -1,0 +1,510 @@
+[
+  {
+    "id": "goblin",
+    "nameFr": "Gobelin",
+    "nameOriginal": "Goblin Warrior",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Fée",
+    "subtype": "Gobelinoïde",
+    "size": "PETITE",
+    "alignment": "Chaotique neutre",
+    "challengeRating": "1/4",
+    "experiencePoints": 50,
+    "armorClass": { "value": 15 },
+    "hitPoints": { "average": 10, "diceFormula": "3d6" },
+    "speed": { "walk": 30 },
+    "abilityScores": { "strength": 8, "dexterity": 15, "constitution": 10, "intelligence": 10, "wisdom": 8, "charisma": 8 },
+    "skills": [ { "name": "Discrétion", "modifier": 6 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 9"],
+    "languages": ["commun", "gobelin"],
+    "traits": [
+      { "name": "Évasion agile (action bonus)", "description": "Le gobelin effectue l'action Se dégager ou Se cacher." }
+    ],
+    "actions": [
+      { "name": "Cimeterre", "description": "Jet d'attaque au corps à corps : +4, allonge 1,50 m. Touché : 5 (1d6 + 2) dégâts tranchants, plus 2 (1d4) dégâts tranchants supplémentaires si le jet d'attaque bénéficiait de l'Avantage." },
+      { "name": "Arc court", "description": "Jet d'attaque à distance : +4, portée 24/72 m. Touché : 5 (1d6 + 2) dégâts perforants, plus 2 (1d4) dégâts perforants supplémentaires si le jet d'attaque bénéficiait de l'Avantage." }
+    ],
+    "variants": ["Gobelin novice (CR 1/8)", "Chef gobelin (CR 1)"],
+    "tags": ["gobelinoïde"]
+  },
+  {
+    "id": "kobold",
+    "nameFr": "Kobold",
+    "nameOriginal": "Kobold Warrior",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Dragon",
+    "size": "PETITE",
+    "alignment": "Neutre",
+    "challengeRating": "1/8",
+    "experiencePoints": 25,
+    "armorClass": { "value": 14 },
+    "hitPoints": { "average": 7, "diceFormula": "3d6 − 3" },
+    "speed": { "walk": 30 },
+    "abilityScores": { "strength": 7, "dexterity": 15, "constitution": 9, "intelligence": 8, "wisdom": 7, "charisma": 8 },
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 8"],
+    "languages": ["commun", "draconique"],
+    "traits": [
+      { "name": "Tactique de meute", "description": "Le kobold bénéficie de l'Avantage sur un jet d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'a pas l'état Neutralisé." },
+      { "name": "Sensibilité à la lumière du soleil", "description": "Tant qu'il est en plein soleil, le kobold subit le Désavantage sur les tests de caractéristique et les jets d'attaque." }
+    ],
+    "actions": [
+      { "name": "Dague", "description": "Jet d'attaque au corps à corps ou à distance : +4, allonge 1,50 m ou portée 6/18 m. Touché : 4 (1d4 + 2) dégâts perforants." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "hobgoblin",
+    "nameFr": "Hobgobelin",
+    "nameOriginal": "Hobgoblin Warrior",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Fée",
+    "subtype": "Gobelinoïde",
+    "size": "MOYENNE",
+    "alignment": "Loyal mauvais",
+    "challengeRating": "1/2",
+    "experiencePoints": 100,
+    "armorClass": { "value": 18 },
+    "hitPoints": { "average": 11, "diceFormula": "2d8 + 2" },
+    "speed": { "walk": 30 },
+    "abilityScores": { "strength": 13, "dexterity": 12, "constitution": 12, "intelligence": 10, "wisdom": 10, "charisma": 9 },
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 10"],
+    "languages": ["commun", "gobelin"],
+    "traits": [
+      { "name": "Tactique de meute", "description": "Le hobgobelin bénéficie de l'Avantage sur un jet d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'a pas l'état Neutralisé." }
+    ],
+    "actions": [
+      { "name": "Épée longue", "description": "Jet d'attaque au corps à corps : +3, allonge 1,50 m. Touché : 12 (2d10 + 1) dégâts tranchants." },
+      { "name": "Arc long", "description": "Jet d'attaque à distance : +3, portée 45/180 m. Touché : 5 (1d8 + 1) dégâts perforants plus 7 (3d4) dégâts de poison." }
+    ],
+    "variants": ["Capitaine hobgobelin (CR 3)"],
+    "tags": ["gobelinoïde"]
+  },
+  {
+    "id": "skeleton",
+    "nameFr": "Squelette",
+    "nameOriginal": "Skeleton",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Mort-vivant",
+    "size": "MOYENNE",
+    "alignment": "Loyal mauvais",
+    "challengeRating": "1/4",
+    "experiencePoints": 50,
+    "armorClass": { "value": 14 },
+    "hitPoints": { "average": 13, "diceFormula": "2d8 + 4" },
+    "speed": { "walk": 30 },
+    "abilityScores": { "strength": 10, "dexterity": 16, "constitution": 15, "intelligence": 6, "wisdom": 8, "charisma": 5 },
+    "damageVulnerabilities": ["contondant"],
+    "damageImmunities": ["poison"],
+    "conditionImmunities": ["épuisement", "empoisonné"],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 9"],
+    "languages": ["Comprend le commun et une autre langue, mais ne peut pas parler"],
+    "actions": [
+      { "name": "Épée courte", "description": "Jet d'attaque au corps à corps : +5, allonge 1,50 m. Touché : 6 (1d6 + 3) dégâts perforants." },
+      { "name": "Arc court", "description": "Jet d'attaque à distance : +5, portée 24/96 m. Touché : 6 (1d6 + 3) dégâts perforants." }
+    ],
+    "variants": ["Squelette de cheval de guerre (CR 1/2)", "Squelette de minotaure (CR 2)"],
+    "tags": []
+  },
+  {
+    "id": "zombie",
+    "nameFr": "Zombie",
+    "nameOriginal": "Zombie",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Mort-vivant",
+    "size": "MOYENNE",
+    "alignment": "Neutre mauvais",
+    "challengeRating": "1/4",
+    "experiencePoints": 50,
+    "armorClass": { "value": 8 },
+    "hitPoints": { "average": 15, "diceFormula": "2d8 + 6" },
+    "speed": { "walk": 20 },
+    "abilityScores": { "strength": 13, "dexterity": 6, "constitution": 16, "intelligence": 3, "wisdom": 6, "charisma": 5 },
+    "savingThrows": [ { "ability": "WISDOM", "modifier": 0 } ],
+    "damageImmunities": ["poison"],
+    "conditionImmunities": ["épuisement", "empoisonné"],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 8"],
+    "languages": ["Comprend le commun et une autre langue, mais ne peut pas parler"],
+    "traits": [
+      { "name": "Ténacité des morts-vivants", "description": "Si des dégâts réduisent le zombie à 0 point de vie, il effectue un jet de sauvegarde de Constitution DD 5 plus les dégâts subis, à moins que les dégâts soient radiants ou issus d'un coup critique. En cas de réussite, le zombie tombe à 1 point de vie au lieu de 0." }
+    ],
+    "actions": [
+      { "name": "Bourrade", "description": "Jet d'attaque au corps à corps : +3, allonge 1,50 m. Touché : 5 (1d8 + 1) dégâts contondants." }
+    ],
+    "variants": ["Zombie d'ogre (CR 2)"],
+    "tags": []
+  },
+  {
+    "id": "ghost",
+    "nameFr": "Fantôme",
+    "nameOriginal": "Ghost",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Mort-vivant",
+    "size": "MOYENNE",
+    "alignment": "Neutre",
+    "challengeRating": "4",
+    "experiencePoints": 1100,
+    "armorClass": { "value": 11 },
+    "hitPoints": { "average": 45, "diceFormula": "10d8" },
+    "speed": { "walk": 5, "fly": 40, "hover": true },
+    "abilityScores": { "strength": 7, "dexterity": 13, "constitution": 10, "intelligence": 10, "wisdom": 12, "charisma": 17 },
+    "damageResistances": ["acide", "contondant", "froid", "feu", "foudre", "perforant", "tranchant", "tonnerre"],
+    "damageImmunities": ["nécrotique", "poison"],
+    "conditionImmunities": ["charmé", "épuisement", "effrayé", "agrippé", "paralysé", "pétrifié", "empoisonné", "à terre", "entravé"],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 11"],
+    "languages": ["commun, plus une autre langue"],
+    "traits": [
+      { "name": "Vision éthérée", "description": "Le fantôme voit jusqu'à 18 m sur le plan Éthéré lorsqu'il se trouve sur le plan Matériel." },
+      { "name": "Déplacement incorporel", "description": "Le fantôme peut se déplacer à travers les créatures et les objets comme s'il s'agissait de terrain difficile. Il subit 5 (1d10) dégâts de force s'il termine son tour à l'intérieur d'un objet." }
+    ],
+    "actions": [
+      { "name": "Attaques multiples", "description": "Le fantôme effectue deux attaques de Toucher flétrissant." },
+      { "name": "Toucher flétrissant", "description": "Jet d'attaque au corps à corps : +5, allonge 1,50 m. Touché : 19 (3d10 + 3) dégâts nécrotiques." },
+      { "name": "Éthérisation", "description": "Le fantôme lance le sort Éthérisation, sans composante et en utilisant le Charisme comme caractéristique d'incantation." },
+      { "name": "Visage horrifiant", "description": "Jet de sauvegarde de Sagesse : DD 13, chaque créature dans un cône de 18 m qui voit le fantôme et n'est pas un mort-vivant. Échec : 10 (2d6 + 3) dégâts psychiques et la cible a l'état Effrayé jusqu'au début du prochain tour du fantôme." },
+      { "name": "Possession (Rechargement 6)", "description": "Jet de sauvegarde de Charisme : DD 13, un humanoïde que le fantôme voit à 1,50 m. Échec : la cible est possédée par le fantôme, qui disparaît ; la cible a l'état Neutralisé et perd le contrôle de son corps." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "ogre",
+    "nameFr": "Ogre",
+    "nameOriginal": "Ogre",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Géant",
+    "size": "GRANDE",
+    "alignment": "Chaotique mauvais",
+    "challengeRating": "2",
+    "experiencePoints": 450,
+    "armorClass": { "value": 11 },
+    "hitPoints": { "average": 68, "diceFormula": "8d10 + 24" },
+    "speed": { "walk": 40 },
+    "abilityScores": { "strength": 19, "dexterity": 8, "constitution": 16, "intelligence": 5, "wisdom": 7, "charisma": 7 },
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 8"],
+    "languages": ["commun", "géant"],
+    "actions": [
+      { "name": "Gourdin", "description": "Jet d'attaque au corps à corps : +6, allonge 1,50 m. Touché : 13 (2d8 + 4) dégâts contondants." },
+      { "name": "Javeline", "description": "Jet d'attaque au corps à corps ou à distance : +6, allonge 1,50 m ou portée 9/36 m. Touché : 11 (2d6 + 4) dégâts perforants." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "troll",
+    "nameFr": "Troll",
+    "nameOriginal": "Troll",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Géant",
+    "size": "GRANDE",
+    "alignment": "Chaotique mauvais",
+    "challengeRating": "5",
+    "experiencePoints": 1800,
+    "armorClass": { "value": 15 },
+    "hitPoints": { "average": 94, "diceFormula": "9d10 + 45" },
+    "speed": { "walk": 30 },
+    "abilityScores": { "strength": 18, "dexterity": 13, "constitution": 20, "intelligence": 7, "wisdom": 9, "charisma": 7 },
+    "skills": [ { "name": "Perception", "modifier": 5 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 15"],
+    "languages": ["géant"],
+    "traits": [
+      { "name": "Membres répugnants (4/jour)", "description": "Si le troll termine un tour Ensanglanté après avoir subi 15 dégâts tranchants ou plus pendant ce tour, un de ses membres est sectionné et devient un Membre de troll agissant juste après le tour du troll. Le troll subit 1 niveau d'Épuisement par membre manquant." },
+      { "name": "Régénération", "description": "Le troll récupère 15 points de vie au début de chacun de ses tours. S'il subit des dégâts d'acide ou de feu, ce trait ne fonctionne pas lors de son tour suivant. Le troll ne meurt que s'il commence son tour à 0 point de vie sans régénérer." }
+    ],
+    "actions": [
+      { "name": "Attaques multiples", "description": "Le troll effectue trois attaques de Déchirure." },
+      { "name": "Déchirure", "description": "Jet d'attaque au corps à corps : +7, allonge 3 m. Touché : 11 (2d6 + 4) dégâts tranchants." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "harpy",
+    "nameFr": "Harpie",
+    "nameOriginal": "Harpy",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Créature monstrueuse",
+    "size": "MOYENNE",
+    "alignment": "Chaotique mauvais",
+    "challengeRating": "1",
+    "experiencePoints": 200,
+    "armorClass": { "value": 11 },
+    "hitPoints": { "average": 38, "diceFormula": "7d8 + 7" },
+    "speed": { "walk": 20, "fly": 40 },
+    "abilityScores": { "strength": 12, "dexterity": 13, "constitution": 12, "intelligence": 7, "wisdom": 10, "charisma": 13 },
+    "senses": ["Perception passive 10"],
+    "languages": ["commun"],
+    "actions": [
+      { "name": "Griffe", "description": "Jet d'attaque au corps à corps : +3, allonge 1,50 m. Touché : 6 (2d4 + 1) dégâts tranchants." },
+      { "name": "Chant enjôleur", "description": "Jet de sauvegarde de Sagesse : DD 11, chaque humanoïde et géant dans une émanation de 90 m centrée sur la harpie. Échec : la cible a l'état Charmé jusqu'à la fin du chant et répète le jet de sauvegarde à la fin de chacun de ses tours. Tant qu'elle est Charmée, la cible a l'état Neutralisé et ignore le Chant enjôleur des autres harpies." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "griffon",
+    "nameFr": "Griffon",
+    "nameOriginal": "Griffon",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Créature monstrueuse",
+    "size": "GRANDE",
+    "alignment": "Non aligné",
+    "challengeRating": "2",
+    "experiencePoints": 450,
+    "armorClass": { "value": 12 },
+    "hitPoints": { "average": 59, "diceFormula": "7d10 + 21" },
+    "speed": { "walk": 30, "fly": 80 },
+    "abilityScores": { "strength": 18, "dexterity": 15, "constitution": 16, "intelligence": 2, "wisdom": 13, "charisma": 8 },
+    "skills": [ { "name": "Perception", "modifier": 5 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 15"],
+    "languages": [],
+    "actions": [
+      { "name": "Attaques multiples", "description": "Le griffon effectue deux attaques de Déchirure." },
+      { "name": "Déchirure", "description": "Jet d'attaque au corps à corps : +6, allonge 1,50 m. Touché : 8 (1d8 + 4) dégâts perforants. Si la cible est une créature de taille Moyenne ou inférieure, elle a l'état Agrippé (DD d'évasion 14) par les deux serres avant du griffon." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "minotaur-of-baphomet",
+    "nameFr": "Minotaure de Baphomet",
+    "nameOriginal": "Minotaur of Baphomet",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Créature monstrueuse",
+    "size": "GRANDE",
+    "alignment": "Chaotique mauvais",
+    "challengeRating": "3",
+    "experiencePoints": 700,
+    "armorClass": { "value": 14 },
+    "hitPoints": { "average": 85, "diceFormula": "10d10 + 30" },
+    "speed": { "walk": 40 },
+    "abilityScores": { "strength": 18, "dexterity": 11, "constitution": 16, "intelligence": 6, "wisdom": 16, "charisma": 9 },
+    "skills": [ { "name": "Perception", "modifier": 7 }, { "name": "Survie", "modifier": 7 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 17"],
+    "languages": ["abyssal"],
+    "actions": [
+      { "name": "Glaive abyssal", "description": "Jet d'attaque au corps à corps : +6, allonge 3 m. Touché : 10 (1d12 + 4) dégâts tranchants plus 10 (3d6) dégâts nécrotiques." },
+      { "name": "Encornage (Rechargement 5–6)", "description": "Jet d'attaque au corps à corps : +6, allonge 1,50 m. Touché : 18 (4d6 + 4) dégâts perforants. Si la cible est de taille Grande ou inférieure et que le minotaure a parcouru 3 m ou plus en ligne droite vers elle avant de la toucher, elle subit 10 (3d6) dégâts perforants supplémentaires et a l'état À terre." }
+    ],
+    "tags": ["démoniaque"]
+  },
+  {
+    "id": "wolf",
+    "nameFr": "Loup",
+    "nameOriginal": "Wolf",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Bête",
+    "size": "MOYENNE",
+    "alignment": "Non aligné",
+    "challengeRating": "1/4",
+    "experiencePoints": 50,
+    "armorClass": { "value": 12 },
+    "hitPoints": { "average": 11, "diceFormula": "2d8 + 2" },
+    "speed": { "walk": 40 },
+    "abilityScores": { "strength": 14, "dexterity": 15, "constitution": 12, "intelligence": 3, "wisdom": 12, "charisma": 6 },
+    "skills": [ { "name": "Perception", "modifier": 5 }, { "name": "Discrétion", "modifier": 4 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 15"],
+    "languages": [],
+    "traits": [
+      { "name": "Tactique de meute", "description": "Le loup bénéficie de l'Avantage sur les jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'a pas l'état Neutralisé." }
+    ],
+    "actions": [
+      { "name": "Morsure", "description": "Jet d'attaque au corps à corps : +4, allonge 1,50 m. Touché : 5 (1d6 + 2) dégâts perforants. Si la cible est une créature de taille Moyenne ou inférieure, elle a l'état À terre." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "giant-rat",
+    "nameFr": "Rat géant",
+    "nameOriginal": "Giant Rat",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Bête",
+    "size": "PETITE",
+    "alignment": "Non aligné",
+    "challengeRating": "1/8",
+    "experiencePoints": 25,
+    "armorClass": { "value": 13 },
+    "hitPoints": { "average": 7, "diceFormula": "2d6" },
+    "speed": { "walk": 30, "climb": 30 },
+    "abilityScores": { "strength": 7, "dexterity": 16, "constitution": 11, "intelligence": 2, "wisdom": 10, "charisma": 4 },
+    "savingThrows": [ { "ability": "DEXTERITY", "modifier": 5 } ],
+    "skills": [ { "name": "Perception", "modifier": 2 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 12"],
+    "languages": [],
+    "traits": [
+      { "name": "Tactique de meute", "description": "Le rat bénéficie de l'Avantage sur un jet d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'a pas l'état Neutralisé." }
+    ],
+    "actions": [
+      { "name": "Morsure", "description": "Jet d'attaque au corps à corps : +5, allonge 1,50 m. Touché : 5 (1d4 + 3) dégâts perforants." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "giant-spider",
+    "nameFr": "Araignée géante",
+    "nameOriginal": "Giant Spider",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Bête",
+    "size": "GRANDE",
+    "alignment": "Non aligné",
+    "challengeRating": "1",
+    "experiencePoints": 200,
+    "armorClass": { "value": 14 },
+    "hitPoints": { "average": 26, "diceFormula": "4d10 + 4" },
+    "speed": { "walk": 30, "climb": 30 },
+    "abilityScores": { "strength": 14, "dexterity": 16, "constitution": 12, "intelligence": 2, "wisdom": 11, "charisma": 4 },
+    "skills": [ { "name": "Perception", "modifier": 4 }, { "name": "Discrétion", "modifier": 7 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 14"],
+    "languages": [],
+    "traits": [
+      { "name": "Escalade arachnéenne", "description": "L'araignée peut escalader des surfaces difficiles, y compris la tête en bas au plafond, sans avoir à effectuer de test de caractéristique." },
+      { "name": "Passe-toile", "description": "L'araignée ignore les restrictions de mouvement causées par les toiles et connaît la position de toute autre créature en contact avec la même toile." }
+    ],
+    "actions": [
+      { "name": "Morsure", "description": "Jet d'attaque au corps à corps : +5, allonge 1,50 m. Touché : 7 (1d8 + 3) dégâts perforants plus 7 (2d6) dégâts de poison." },
+      { "name": "Toile (Rechargement 5–6)", "description": "Jet de sauvegarde de Dextérité : DD 13, une créature que l'araignée voit à 18 m. Échec : la cible a l'état Entravé jusqu'à ce que la toile soit détruite (CA 10 ; PV 5 ; vulnérabilité au feu ; immunité au poison et aux dégâts psychiques)." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "brown-bear",
+    "nameFr": "Ours brun",
+    "nameOriginal": "Brown Bear",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Bête",
+    "size": "GRANDE",
+    "alignment": "Non aligné",
+    "challengeRating": "1",
+    "experiencePoints": 200,
+    "armorClass": { "value": 11 },
+    "hitPoints": { "average": 22, "diceFormula": "3d10 + 6" },
+    "speed": { "walk": 40, "climb": 30 },
+    "abilityScores": { "strength": 17, "dexterity": 12, "constitution": 15, "intelligence": 2, "wisdom": 13, "charisma": 7 },
+    "skills": [ { "name": "Perception", "modifier": 3 } ],
+    "senses": ["Vision dans le noir 60 pieds", "Perception passive 13"],
+    "languages": [],
+    "actions": [
+      { "name": "Attaques multiples", "description": "L'ours effectue une attaque de Morsure et une attaque de Griffe." },
+      { "name": "Morsure", "description": "Jet d'attaque au corps à corps : +5, allonge 1,50 m. Touché : 7 (1d8 + 3) dégâts perforants." },
+      { "name": "Griffe", "description": "Jet d'attaque au corps à corps : +5, allonge 1,50 m. Touché : 5 (1d4 + 3) dégâts tranchants. Si la cible est de taille Grande ou inférieure, elle a l'état À terre." }
+    ],
+    "tags": []
+  },
+  {
+    "id": "giant-crocodile",
+    "nameFr": "Crocodile géant",
+    "nameOriginal": "Giant Crocodile",
+    "source": {
+      "name": "SRD 5.2.1",
+      "edition": "5e (2024)",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "retrievedOn": "2026-07-15"
+    },
+    "type": "Bête",
+    "size": "TRES_GRANDE",
+    "alignment": "Non aligné",
+    "challengeRating": "5",
+    "experiencePoints": 1800,
+    "armorClass": { "value": 14 },
+    "hitPoints": { "average": 85, "diceFormula": "9d12 + 27" },
+    "speed": { "walk": 30, "swim": 50 },
+    "abilityScores": { "strength": 21, "dexterity": 9, "constitution": 17, "intelligence": 2, "wisdom": 10, "charisma": 7 },
+    "skills": [ { "name": "Discrétion", "modifier": 5 } ],
+    "senses": ["Perception passive 10"],
+    "languages": [],
+    "traits": [
+      { "name": "Apnée", "description": "Le crocodile peut retenir sa respiration pendant 1 heure." }
+    ],
+    "actions": [
+      { "name": "Attaques multiples", "description": "Le crocodile effectue une attaque de Morsure et une attaque de Queue." },
+      { "name": "Morsure", "description": "Jet d'attaque au corps à corps : +8, allonge 1,50 m. Touché : 21 (3d10 + 5) dégâts perforants. Si la cible est de taille Grande ou inférieure, elle a l'état Agrippé (DD d'évasion 15) et ne peut plus être ciblée par la Queue tant qu'elle est Agrippée." },
+      { "name": "Queue", "description": "Jet d'attaque au corps à corps : +8, allonge 3 m. Touché : 18 (3d8 + 5) dégâts contondants. Si la cible est de taille Grande ou inférieure, elle a l'état À terre." }
+    ],
+    "tags": []
+  }
+]

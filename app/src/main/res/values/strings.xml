@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grimoire D&#38;D</string>
+
+    <!-- Accueil -->
+    <string name="home_title">Grimoire D&#38;D</string>
+    <string name="home_search_placeholder">Rechercher une créature…</string>
+    <string name="home_section_featured">Créature du jour</string>
+    <string name="home_section_random_action">Créature aléatoire</string>
+    <string name="home_section_favorites">Favoris</string>
+    <string name="home_section_recent">Consultés récemment</string>
+    <string name="home_see_all">Voir tout</string>
+    <string name="home_open_bestiary">Ouvrir le bestiaire</string>
+    <string name="home_empty_favorites">Aucun favori pour l’instant. Ouvrez une fiche et appuyez sur l’étoile pour l’ajouter ici.</string>
+    <string name="home_empty_recent">Vous n’avez encore consulté aucune créature.</string>
+    <string name="home_upcoming_categories">Sorts, objets magiques et autres catégories : à venir</string>
+
+    <!-- Bestiaire -->
+    <string name="bestiary_title">Bestiaire</string>
+    <string name="bestiary_toggle_grid">Affichage grille</string>
+    <string name="bestiary_toggle_list">Affichage liste</string>
+    <string name="bestiary_filters">Filtres</string>
+    <string name="bestiary_filters_reset">Réinitialiser</string>
+    <string name="bestiary_filters_apply">Appliquer</string>
+    <string name="bestiary_sort">Trier</string>
+    <string name="bestiary_sort_alphabetical">Alphabétique</string>
+    <string name="bestiary_sort_challenge_rating">Par danger (CR)</string>
+    <string name="bestiary_sort_size">Par taille</string>
+    <string name="bestiary_sort_recent">Consultation récente</string>
+    <string name="bestiary_empty_results">Aucune créature ne correspond à votre recherche.</string>
+    <string name="bestiary_empty_reset_action">Réinitialiser les filtres</string>
+    <string name="bestiary_filter_type">Type</string>
+    <string name="bestiary_filter_size">Taille</string>
+    <string name="bestiary_filter_challenge_rating">Danger (CR)</string>
+    <string name="bestiary_filter_environment">Environnement</string>
+    <string name="bestiary_filter_alignment">Alignement</string>
+    <string name="bestiary_filter_source">Source</string>
+    <string name="bestiary_filter_favorites_only">Favoris uniquement</string>
+
+    <!-- Fiche détaillée -->
+    <string name="detail_favorite_add">Ajouter aux favoris</string>
+    <string name="detail_favorite_remove">Retirer des favoris</string>
+    <string name="detail_section_stats">Statistiques</string>
+    <string name="detail_section_traits">Traits particuliers</string>
+    <string name="detail_section_actions">Actions</string>
+    <string name="detail_section_reactions">Réactions</string>
+    <string name="detail_section_legendary_actions">Actions légendaires</string>
+    <string name="detail_section_lair_actions">Actions de repaire</string>
+    <string name="detail_section_lore">Description &#38; historique</string>
+    <string name="detail_section_senses">Sens et langues</string>
+    <string name="detail_section_resistances">Résistances et immunités</string>
+    <string name="detail_source_label">Source : %1$s</string>
+    <string name="detail_image_zoom">Agrandir l’illustration</string>
+    <string name="detail_image_content_description">Illustration de %1$s</string>
+    <string name="detail_no_image">Illustration indisponible</string>
+    <string name="detail_label_ac">CA</string>
+    <string name="detail_label_hp">PV</string>
+    <string name="detail_label_speed">Vitesse</string>
+    <string name="detail_label_saving_throws">Jets de sauvegarde</string>
+    <string name="detail_label_skills">Compétences</string>
+    <string name="detail_label_senses">Sens</string>
+    <string name="detail_label_languages">Langues</string>
+    <string name="detail_label_vulnerabilities">Vulnérabilités</string>
+    <string name="detail_label_resistances">Résistances</string>
+    <string name="detail_label_damage_immunities">Immunités (dégâts)</string>
+    <string name="detail_label_condition_immunities">Immunités (états)</string>
+    <string name="detail_label_variants">Variantes</string>
+
+    <!-- Paramètres -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_theme">Apparence</string>
+    <string name="settings_theme_system">Système</string>
+    <string name="settings_theme_light">Clair</string>
+    <string name="settings_theme_dark">Sombre (grimoire nocturne)</string>
+    <string name="settings_reset_data">Réinitialiser les données locales</string>
+    <string name="settings_reset_data_description">Supprime les favoris et l’historique de consultation. Cette action est irréversible.</string>
+    <string name="settings_reset_confirm">Réinitialiser</string>
+    <string name="settings_cancel">Annuler</string>
+    <string name="settings_sources_title">Sources &#38; licences</string>
+    <string name="settings_sources_body">Les données de créatures proviennent du System Reference Document 5.2.1, publié par Wizards of the Coast sous licence Creative Commons Attribution 4.0 International (CC BY 4.0).</string>
+
+    <!-- Erreurs génériques -->
+    <string name="error_generic_title">Un problème est survenu</string>
+    <string name="error_generic_action_retry">Réessayer</string>
+    <string name="error_offline_message">Vous semblez hors ligne. Les créatures déjà consultées restent disponibles.</string>
+    <string name="error_image_load_failed">Image indisponible</string>
+
+    <!-- Accessibilité générique -->
+    <string name="cd_back">Retour</string>
+    <string name="cd_search">Rechercher</string>
+    <string name="cd_clear_search">Effacer la recherche</string>
+    <string name="cd_favorite_star">Favori</string>
+    <string name="cd_settings">Paramètres</string>
+</resources>

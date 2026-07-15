@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette "grimoire" : parchemin le jour, encre nocturne la nuit. Usage Compose détaillé dans ui/theme/Color.kt -->
+    <color name="grimoire_parchment">#F4ECD8</color>
+    <color name="grimoire_night">#151016</color>
+</resources>

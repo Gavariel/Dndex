@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Grimoire ouvert stylisé, doré sur fond sombre. Icône temporaire en attendant une DA finale. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#D8B04A"
+        android:pathData="M54,34
+            C48,28 36,25 26,27
+            L26,72
+            C36,70 48,73 54,79
+            C60,73 72,70 82,72
+            L82,27
+            C72,25 60,28 54,34
+            Z" />
+    <path
+        android:fillColor="#2B1B33"
+        android:pathData="M54,34 L54,79" />
+    <path
+        android:fillColor="#F4ECD8"
+        android:pathData="M31,35 L48,35 L48,38 L31,38 Z" />
+    <path
+        android:fillColor="#F4ECD8"
+        android:pathData="M31,44 L46,44 L46,47 L31,47 Z" />
+    <path
+        android:fillColor="#F4ECD8"
+        android:pathData="M31,53 L48,53 L48,56 L31,56 Z" />
+    <path
+        android:fillColor="#F4ECD8"
+        android:pathData="M60,35 L77,35 L77,38 L60,38 Z" />
+    <path
+        android:fillColor="#F4ECD8"
+        android:pathData="M62,44 L77,44 L77,47 L62,47 Z" />
+    <path
+        android:fillColor="#F4ECD8"
+        android:pathData="M60,53 L77,53 L77,56 L60,56 Z" />
+    <path
+        android:fillColor="#D8B04A"
+        android:pathData="M54,16 L57,23 L64,23 L58,27 L60,34 L54,30 L48,34 L50,27 L44,23 L51,23 Z" />
+</vector>

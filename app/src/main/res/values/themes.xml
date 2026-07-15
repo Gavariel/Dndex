@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème système minimal (fenêtre, barre d'état) ; le thème visuel complet vit dans ui/theme (Compose). -->
+    <style name="Theme.Grimoire" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/grimoire_parchment</item>
+        <item name="android:navigationBarColor">@color/grimoire_parchment</item>
+        <item name="android:windowBackground">@color/grimoire_parchment</item>
+    </style>
+</resources>

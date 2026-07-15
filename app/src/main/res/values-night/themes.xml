@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Grimoire" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/grimoire_night</item>
+        <item name="android:navigationBarColor">@color/grimoire_night</item>
+        <item name="android:windowBackground">@color/grimoire_night</item>
+    </style>
+</resources>
